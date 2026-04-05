@@ -1,16 +1,15 @@
-## Hi there 👋
+```
+root@PintoArchive:~# whoami
+Bernardo Pinto
 
-<!--
-**PintoArchive/PintoArchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+root@PintoArchive:~# cat about.txt
+Nothing here — just repos getting dust.
+Public/private archive, feel free to look around.
 
-Here are some ideas to get you started:
+root@PintoArchive:~# cd ../real-stuff
+root@PintoArchive:~# vim note.txt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+>>> This is just an archive.
+>>> The real stuff is at github.com/PintoBernardo
+>>> :q!
+```
