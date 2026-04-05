@@ -15,4 +15,4 @@ root@PintoArchive:~# vim note.txt
 ```
 
 
-> Avatar: https://dicebear.com/ - Fun Emoji Set by Davis Uche is licensed under CC BY 4.0.
+> Avatar: https://dicebear.com/ - Bottts by Pablo Stanley is licensed under Free for personal and commercial use.
