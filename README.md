@@ -13,3 +13,6 @@ root@PintoArchive:~# vim note.txt
 >>> The real stuff is at github.com/PintoBernardo
 >>> :q!
 ```
+
+
+> Avatar: https://dicebear.com/ - Fun Emoji Set by Davis Uche is licensed under CC BY 4.0.
