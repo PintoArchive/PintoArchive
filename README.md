@@ -7,7 +7,7 @@ Nothing here — just repos getting dust.
 Public/private archive, feel free to look around.
 
 root@PintoArchive:~# cd ../real-stuff
-root@PintoArchive:~# vim note.txt
+root@PintoArchive:../real-stuff# vim note.txt
 
 >>> This is just an archive.
 >>> The real stuff is at github.com/PintoBernardo
